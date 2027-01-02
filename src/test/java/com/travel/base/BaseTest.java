@@ -18,6 +18,9 @@ public class BaseTest {
 
     // Home page address. Used by Flight Search test cases TC06 to TC08.
     protected static final String HOME_URL = "https://phptravels.net";
+    
+    // Signup page address. Used by Signup test cases TC09 to TC12.
+    protected static final String SIGNUP_URL = "https://phptravels.net/signup";
 
     // Runs BEFORE each test case: opens a fresh Chrome window.
     @BeforeMethod
