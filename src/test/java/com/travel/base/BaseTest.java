@@ -14,8 +14,10 @@ public class BaseTest {
     public static WebDriver driver;
 
     // Login page address. Used by Login test cases TC01 to TC05.
-    // Paste your Login page address between the quotes.
     protected static final String LOGIN_URL = "https://phptravels.net/login";
+
+    // Home page address. Used by Flight Search test cases TC06 to TC08.
+    protected static final String HOME_URL = "https://phptravels.net";
 
     // Runs BEFORE each test case: opens a fresh Chrome window.
     @BeforeMethod
